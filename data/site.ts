@@ -6,9 +6,9 @@ export const site = {
   name: "Ibrahim Byiringiro",
   shortName: "Ibrahim",
   initials: "IB",
-  title: "Data Scientist & Senior Statistician",
+  title: "Data Scientist & Statistician",
   // These phrases are typed out one by one in the hello ("I'm a ...")
-  roles: ["Data Scientist", "Senior Statistician", "Project Manager"],
+  roles: ["Data Scientist", "Statistician", "Project Manager"],
   tagline:
     "I translate complex data into actionable insights to drive decision-making. 15+ years applying statistics, data science, and automation to solve real-world problems across business, education, government, and international development.",
   location: "Boston, MA",
@@ -25,7 +25,7 @@ export const site = {
 export const about = {
   heading: "Get To Know Me",
   paragraphs: [
-    "I'm a father of two sons and a data enthusiast with 15+ years of experience applying statistics, data science and quantitative research to complex problems in business, education, government and international development.",
+    "I'm a data enthusiast with 15+ years of experience applying statistics, data science and quantitative research to complex problems in business, education, government and international development.",
     "I've led research and data modernization initiatives, built automated reporting systems and interactive dashboards, and led teams of statisticians and analysts. I enjoy pairing deep methodological rigor with hands-on tooling such asSQL, R, Python, Stata, Google AppScript and BigData tools (the Apaches,TensorFlow, etc).",
     "Outside of data, I enjoy spending time with my family and friends, volunteering, running, playing basketball and soccer, and exploring the outdoors.",
   ],
@@ -50,7 +50,7 @@ export type Job = {
 
 export const experience: Job[] = [
     {
-    title: "Consultant & Freelancer",
+    title: "Consultant",
     org: "Personal Projects & Clients",
     place: "Since 2016",
     short: "IB",
@@ -61,8 +61,8 @@ export const experience: Job[] = [
       "Make smarter decisions with clear insights, interactive dashboards, and performance tracking.",
       "Save time and reduce costs by automating repetitive tasks, data processing, and reporting.",
       "Turn data into reliable evidence through statistical analysis, surveys, and research.",
-      "Improve data quality and security with better data management, validation, and privacy practices.",
-      "Empower your team with customized training, practical tools, and ongoing technical support.",
+      "Improve data quality and security with better data governance, validation, and privacy practices.",
+      "Empower team with customized training, practical tools, and ongoing technical support.",
     ],
   },
   {
@@ -75,9 +75,9 @@ export const experience: Job[] = [
     tags: ["SQL", "R", "STATA", "AppsScript", "PowerBI", "Looker Studio", "Excel", "Snowflake", "BigQuery", "DBeaver"],
     bullets: [
       "Led analytics and reporting initiatives supporting programs serving 100+ schools and 50k+ students, staff and families.",
-      "Built interactive dashboards giving users real-time analytical and operational insight.",
-      "Modernized compliance reporting with SQL, R, Stata and Google Apps Script, cutting manual processing time.",
-      "Trained analysts and cross-functional teams on data literacy and best practices.",
+      "Built interactive PowerBi, Looker studio, and Excel dashboards giving users real-time analytical and operational insight.",
+      "Modernized compliance reporting with SQL, R, Stata and Google Apps Script, cutting manual processing time from days to minutes.",
+      "Trained over 100 analysts and cross-functional teams on data literacy and best practices.",
     ],
   },
   {
@@ -165,8 +165,6 @@ export const certifications = [
 export const languages = [
   { name: "English", level: "Fluent" },
   { name: "French", level: "Moderate" },
-  { name: "Swahili", level: "Moderate" },
-  { name: "Kinyarwanda", level: "Native Speaker" },
 ];
 
 export const navLinks = [

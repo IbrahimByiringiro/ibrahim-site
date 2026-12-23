@@ -37,7 +37,7 @@ export default function Typewriter({ words, prefix = true }: { words: string[]; 
   return (
     <span aria-label={`${prefix ? "I'm" : ""}${words.join(", ")}`}>
       <span aria-hidden>
-        {prefix && <>I&apos;m </>}{article} {text}
+        {prefix && <>I&apos;m {article} </>} {text}
         <span className="ml-0.5 inline-block h-[1em] w-[2px] animate-pulse bg-current align-middle" />
       </span>
     </span>
